@@ -5,7 +5,7 @@ Players must travel to Lyoko, engage hostile units, and deactivate the active to
 * If players deactivate the tower in time, the round is completed successfully.
 
 ## Player Roles 
-Players can select a character via the Supercomputer interface. Available options include:
+Players can select an ability via the Supercomputer interface. Available options include:
 
 * Ulrich 
 * Odd 
