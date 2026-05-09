@@ -1,4 +1,3 @@
-# Locations 
 ## Earth 
 The **Kadic Academy** functions as the central hub for players. At present, it serves primarily as an exploration area, with additional gameplay features planned for future updates.
 
