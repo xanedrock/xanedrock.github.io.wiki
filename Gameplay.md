@@ -7,8 +7,8 @@ Players must travel to Lyoko, engage hostile units, and deactivate the active to
 ## Player Roles 
 Players can select an ability via the Supercomputer interface. Available options include:
 
-* Ulrich 
-* Odd 
-* Yumi 
-* Aelita 
-* William
+* Samurai (Ulrich)
+* Archer  (Odd)
+* Valkyrie (Yumi)
+* Guardian (Aelita)
+* Dreadknight (William)
