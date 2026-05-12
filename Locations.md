@@ -20,4 +20,10 @@ The virtual world of Lyoko has been recreated with all five sectors:
 
 ## Planned Expansions 
 
-A City area will be introduced to support the Academy and prevent it from feeling isolated. The Digital Sea is planned to enable Skid-based travel from Sector 5. The Cortex, inspired by Tyron’s virtual world, will feature hostile enemies and new challenges. 
+A City area will be introduced to support the Academy and prevent it from feeling isolated.
+
+More towers in Lyoko.
+
+The Digital Sea is planned to enable Skid-based travel from Sector 5. 
+
+The Cortex from Code Lyoko Evolution, inspired by Tyron’s virtual world, will feature hostile enemies and new challenges. 
